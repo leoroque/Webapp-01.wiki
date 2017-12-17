@@ -10,6 +10,7 @@ Java dependency manager
 
 
 ## Git
+ Distributed version control system
 
 * `git init` initiate a local git repository
 
